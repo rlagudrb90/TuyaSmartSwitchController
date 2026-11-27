@@ -1,0 +1,12 @@
+# Local keys, tokens, signing keystore - never commit
+secrets/
+*.jks
+*.keystore
+*.pass
+
+# Build output
+android/build/
+*.apk
+
+__pycache__/
+*.pyc
